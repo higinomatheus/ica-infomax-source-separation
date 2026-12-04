@@ -1,0 +1,4 @@
+algorithm,n_samples,n_components,n_iterations,reached_iteration_limit,execution_time_seconds
+Extended Infomax,100,2,77,False,0.04869180799869355
+Extended Infomax,10000,2,500,True,0.3944953179998265
+Extended Infomax,100000,2,500,True,1.396059429000161
