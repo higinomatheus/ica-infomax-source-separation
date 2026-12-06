@@ -1,0 +1,7 @@
+metric,100,10000,100000
+estimated_mi,Infomax,Tie,Extended Infomax
+execution_time_seconds,Infomax,Infomax,Infomax
+global_nmse,Infomax,Infomax,Infomax
+mean_correlation,Infomax,Infomax,Infomax
+mean_sdr_db,Infomax,Infomax,Extended Infomax
+n_iterations,Extended Infomax,Tie,Tie

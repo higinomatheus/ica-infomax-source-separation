@@ -2,7 +2,7 @@
 
 Projeto acadêmico desenvolvido para o **Trabalho Prático 2 — Análise de Componentes Independentes em Dados Não Cegos**.
 
-**Status:** Em desenvolvimento — análise exploratória e implementação do Infomax clássico concluídas.
+**Status:** Em desenvolvimento — análise exploratória, Infomax, Extended Infomax e análise comparativa implementados.
 
 ## Objetivo
 
@@ -29,7 +29,7 @@ Como o arquivo não contém sinais misturados explicitamente identificados, foi 
 1. Análise exploratória e caracterização estatística das fontes.
 2. Geração dos sinais misturados por meio de uma matriz fixa e invertível.
 3. Centralização e whitening por PCA, sem redução de dimensionalidade.
-4. Aplicação do Infomax e, em etapa posterior, do Extended Infomax com MNE-Python.
+4. Aplicação do Infomax e do Extended Infomax com MNE-Python.
 5. Alinhamento das componentes estimadas utilizando correlação absoluta de Pearson, algoritmo Húngaro e ajuste de escala, sinal e média por mínimos quadrados.
 6. Avaliação quantitativa das fontes recuperadas e da dependência estatística entre as componentes.
 7. Comparação dos experimentos considerando o algoritmo e o tamanho amostral.
@@ -60,7 +60,7 @@ O algoritmo é executado por meio da função `mne.preprocessing.infomax`, após
 | Whitening | PCA (Scikit-learn) |
 | Vizinhos para informação mútua | 5 |
 
-Os parâmetros acima correspondem à configuração proposta na implementação do notebook. Para a comparação com o Extended Infomax, pretende-se manter as demais condições experimentais constantes.
+Os parâmetros acima correspondem à configuração proposta na implementação do notebook. Para a comparação com o Extended Infomax, foram mantidas as demais condições experimentais constantes.
 
 ## Métricas de avaliação
 
@@ -83,9 +83,9 @@ Também são registrados o número de iterações e o tempo de execução do alg
 | 1 | Infomax | 100 | Concluída |
 | 2 | Infomax | 10.000 | Concluída |
 | 3 | Infomax | 100.000 | Concluída |
-| 4 | Extended Infomax | 100 | Pendente |
-| 5 | Extended Infomax | 10.000 | Pendente |
-| 6 | Extended Infomax | 100.000 | Pendente |
+| 4 | Extended Infomax | 100 | Concluída |
+| 5 | Extended Infomax | 10.000 | Concluída |
+| 6 | Extended Infomax | 100.000 | Concluída |
 
 A análise comparativa investigará a influência do tamanho amostral e da variante do algoritmo na qualidade da separação.
 
@@ -93,8 +93,8 @@ A análise comparativa investigará a influência do tamanho amostral e da varia
 
 - [x] Análise exploratória dos dados (`01_exploratory_analysis.ipynb`).
 - [x] Implementação e avaliação do Infomax clássico (`02_infomax.ipynb`).
-- [ ] Implementação do Extended Infomax (`03_extended_infomax.ipynb`).
-- [ ] Análise comparativa (`04_comparative_analysis.ipynb`).
+- [x] Implementação do Extended Infomax (`03_extended_infomax.ipynb`).
+- [x] Análise comparativa (`04_comparative_analysis.ipynb`).
 - [ ] Elaboração do relatório técnico.
 - [ ] Preparação da apresentação oral.
 
@@ -158,13 +158,16 @@ Selecione o kernel do ambiente virtual `.venv` e execute os notebooks concluído
 1. `notebooks/01_exploratory_analysis.ipynb`
 2. `notebooks/02_infomax.ipynb`
 
-Os notebooks de Extended Infomax e análise comparativa serão incorporados posteriormente.
+3. `notebooks/03_extended_infomax.ipynb`
+4. `notebooks/04_comparative_analysis.ipynb`
+
+O quarto notebook lê os oito CSVs existentes, valida sua consistência e exporta sete tabelas comparativas e gráficos em PNG e PDF. Não é necessário executar novamente os algoritmos para reproduzir a comparação.
 
 ## Resultados
 
 A implementação do Infomax clássico contempla a visualização das componentes estimadas, o alinhamento com as fontes de referência, a avaliação quantitativa e a exportação das métricas em CSV.
 
-Os resultados numéricos consolidados, gráficos comparativos e conclusões serão incorporados ao README após a análise dos experimentos.
+O Infomax clássico apresentou menor NMSE global nos três conjuntos. Ambos os algoritmos atingiram 500 iterações nos conjuntos de 10.000 e 100.000 amostras. Os tempos registrados são medições pontuais; não constituem um benchmark controlado. A discussão detalhada está no quarto notebook.
 
 ## Referências
 
@@ -176,3 +179,4 @@ Os resultados numéricos consolidados, gráficos comparativos e conclusões ser�
 ---
 
 Este projeto possui finalidade acadêmica e encontra-se em desenvolvimento. A metodologia e os resultados serão consolidados após a conclusão dos experimentos.
+
