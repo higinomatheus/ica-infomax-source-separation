@@ -1,19 +1,19 @@
 n_samples,metric,best_algorithm,best_value
-100,global_nmse,Infomax,0.0003040559308708
+100,global_nmse,Infomax,0.000304055930870835
 10000,global_nmse,Infomax,2.7563180150581705e-05
-100000,global_nmse,Infomax,1.945382728895154e-05
-100,mean_correlation,Infomax,0.9998479570918112
-10000,mean_correlation,Infomax,0.9999862182212408
-100000,mean_correlation,Infomax,0.9999902730383656
+100000,global_nmse,Infomax,1.9453827288951545e-05
+100,mean_correlation,Infomax,0.9998479570918111
+10000,mean_correlation,Infomax,0.9999862182212407
+100000,mean_correlation,Infomax,0.9999902730383655
 100,mean_sdr_db,Infomax,35.922629368889595
 10000,mean_sdr_db,Infomax,54.994286793777896
 100000,mean_sdr_db,Extended Infomax,49.03868471923167
 100,estimated_mi,Infomax,0.0
 10000,estimated_mi,Tie,0.0
 100000,estimated_mi,Extended Infomax,0.0
-100,execution_time_seconds,Infomax,0.0205567849989165
-10000,execution_time_seconds,Infomax,0.2143855130016163
-100000,execution_time_seconds,Infomax,1.2123405590027687
+100,execution_time_seconds,Infomax,0.06499471899996934
+10000,execution_time_seconds,Infomax,0.7068770089999816
+100000,execution_time_seconds,Infomax,6.230858084999909
 100,n_iterations,Extended Infomax,77.0
 10000,n_iterations,Tie,500.0
 100000,n_iterations,Tie,500.0
